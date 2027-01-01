@@ -47,7 +47,8 @@ jobs:
       - name: Build and push image
         uses: docker/build-push-action@v7
         with:
-          context: Docker-AWS-CI_CD-Practice
+          context: .
+          file: ./dockerfile
           push: true
           platforms: linux/amd64   # must match the CPU in your task definition
           tags: |
